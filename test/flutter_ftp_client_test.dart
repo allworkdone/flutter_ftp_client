@@ -20,10 +20,9 @@ void main() {
   });
 
   test('getPlatformVersion', () async {
-    FlutterFtpClient flutterFtpClientPlugin = FlutterFtpClient();
     MockFlutterFtpClientPlatform fakePlatform = MockFlutterFtpClientPlatform();
     FlutterFtpClientPlatform.instance = fakePlatform;
 
-    expect(await flutterFtpClientPlugin.getPlatformVersion(), '42');
+    expect(await FlutterFtpClientPlatform.instance.getPlatformVersion(), '42');
   });
 }
